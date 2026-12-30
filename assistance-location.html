@@ -11,40 +11,45 @@
 <script src="kit.js" defer blocking="render"></script>
 <link rel="stylesheet" href="biblio/bouton-porte.css">
 <style>
-.compo-95655502 { padding-inline: var(--bord); padding-block: clamp(2rem,6vw,7rem); background: var(--fond-2); color: var(--texte); }
-.compo-95655502 .composition { display: grid; gap: 2.5rem; align-items: center; }
-.compo-95655502 .demande { min-width: 0; max-width: 39rem; }
-.compo-95655502 h2 { font-family: var(--titre); font-size: clamp(2.35rem,5.2vw,6.7rem); line-height: 1.04; font-weight: 400; letter-spacing: -.045em; margin: 0 0 1.4rem; text-wrap: balance; }
-.compo-95655502 p { font-size: clamp(1rem,1.3vw,1.23rem); line-height: 1.6; max-width: 42ch; margin: 0; }
-.compo-95655502 .platine { display: grid; gap: 2px; background: #a58960; padding: 6px; margin: 2rem 0 1.5rem; max-width: 29rem; box-shadow: inset 0 0 0 1px #725c3d,0 5px 12px #00261e15; }
-.compo-95655502 .platine label { display: flex; align-items: center; gap: 1rem; padding: .9rem 1rem; cursor: pointer; background: linear-gradient(100deg,#dfc39b,#f0dbba 48%,#d1b288); color: #082d24; min-height: 3.75rem; font-size: 1.05rem; }
-.compo-95655502 .platine input { appearance: none; flex: none; width: 1.45rem; height: 1.45rem; border: 1px solid #735b3d; border-radius: 50%; box-shadow: inset 0 1px 3px #60452166,0 1px 1px #fff8; background: #ead4b0; margin: 0; transition: transform .25s; }
-.compo-95655502 .platine input:checked { background: #063c30; border: 4px solid #ebd4b0; outline: 1px solid #725c3d; }
-.compo-95655502 .platine label:has(input:checked) { font-weight: 600; }
-.compo-95655502 .platine label:hover, .compo-95655502 .platine label:active { background: #f4dfbb; }
-.compo-95655502 .platine label:active input { transform: scale(.84); }
-.compo-95655502 .platine label:focus-within { outline: 3px solid #00261e; outline-offset: 2px; z-index: 1; }
-.compo-95655502 .fiche { margin-bottom: 1.8rem; min-height: 8rem; }
-.compo-95655502 .fiche h3 { font: 400 clamp(1.45rem,2.1vw,2.5rem)/1.2 var(--titre); margin: 0 0 .6rem; }
-.compo-95655502 .bain { display: none; }
-.compo-95655502 .composition:has(input[value=bain]:checked) .chambre { display: none; }
-.compo-95655502 .composition:has(input[value=bain]:checked) .bain { display: block; }
-.compo-95655502 figure { position: relative; margin: 0; min-width: 0; padding: 0 0 1rem 1rem; }
-.compo-95655502 figure:before { content: ''; position: absolute; inset: 1rem 1rem 0 0; background: #00261e; }
-.compo-95655502 .vue { position: relative; width: 100%; aspect-ratio: 4/5; max-height: 51rem; object-fit: cover; }
-.compo-95655502 .sceau { position: absolute; bottom: 2.2rem; left: 0; width: clamp(4rem,7vw,7rem); padding: .38rem; background: #01231c; border-radius: 50%; }
-.compo-95655502 .sceau img { display: block; width: 100%; border-radius: 50%; }
-.compo-95655502 .btn:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
-.compo-95655502 .btn:hover, .compo-95655502 .btn:active { text-decoration: underline; text-underline-offset: .25em; }
-@media(min-width:52rem) { .compo-95655502 .composition { grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); gap: clamp(3rem,7vw,10rem); }
-.compo-95655502 figure { max-width: 49rem; }
-.compo-95655502 .fiche { min-height: 9rem; } }
-@keyframes compo-95655502-linge { from { clip-path: inset(0 0 15% 0); opacity: .5; } to { clip-path: inset(0); opacity: 1; } }
-@keyframes compo-95655502-ficheL { from { transform: translateY(6px); opacity: .4; } to { transform: translateY(0); opacity: 1; } }
-@media(prefers-reduced-motion:no-preference) { .compo-95655502 .composition:focus-within .vue { animation: compo-95655502-linge .48s cubic-bezier(.19,.8,.25,1); }
-.compo-95655502 .composition:focus-within .fiche { animation: compo-95655502-ficheL .35s ease-out; } }
-@media(prefers-reduced-motion:reduce) { .compo-95655502 .platine input { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-95655502, .compo-95655502 *, .compo-95655502 *::before, .compo-95655502 *::after { animation: none !important; transition: none !important; } }
+.compo-d1033ff7 { padding-inline: var(--bord); padding-block: clamp(1.65rem,3vw,3.8rem); background: var(--fond-2); color: var(--texte); }
+.compo-d1033ff7 .composition { display: grid; gap: 1.6rem; align-items: start; max-width: 110rem; }
+.compo-d1033ff7 .demande { min-width: 0; max-width: 39rem; display: block; }
+.compo-d1033ff7 .demande h2 { font: 400 clamp(2.15rem,4vw,4.5rem)/1.05 var(--titre); letter-spacing: -.045em; margin: 0 0 .9rem; max-width: 17ch; text-wrap: balance; }
+.compo-d1033ff7 .demande p { font: 400 clamp(1rem,1.12vw,1.15rem)/1.48 var(--corps); max-width: 43ch; margin: 0; }
+.compo-d1033ff7 .platine { display: grid; gap: 2px; background: #a58960; padding: 5px; margin: 1.15rem 0; max-width: 31rem; box-shadow: inset 0 0 0 1px #725c3d,0 5px 12px #00261e15; }
+.compo-d1033ff7 .platine label { display: flex; align-items: center; gap: .75rem; padding: .7rem .85rem; box-sizing: border-box; cursor: pointer; background: linear-gradient(100deg,#dfc39b,#f0dbba 48%,#d1b288); color: #082d24; min-height: 3rem; font: 400 1rem/1.3 var(--corps); }
+.compo-d1033ff7 .platine input { appearance: none; flex: none; width: 1.35rem; height: 1.35rem; border: 1px solid #735b3d; border-radius: 50%; box-shadow: inset 0 1px 3px #60452166,0 1px 1px #fff8; background: #ead4b0; margin: 0; transition: transform .25s; }
+.compo-d1033ff7 .platine input:checked { background: #063c30; border: 4px solid #ebd4b0; outline: 1px solid #725c3d; }
+.compo-d1033ff7 .platine label:has(input:checked) { font-weight: 600; }
+.compo-d1033ff7 .platine label:hover, .compo-d1033ff7 .platine label:active { background: #f4dfbb; }
+.compo-d1033ff7 .platine label:active input { transform: scale(.84); }
+.compo-d1033ff7 .platine label:has(input:focus-visible) { outline: 3px solid #00261e; outline-offset: 2px; z-index: 1; }
+.compo-d1033ff7 .reponses { margin: 0 0 1.1rem; }
+.compo-d1033ff7 .demande .fiche { margin: 0; padding: 0; min-height: 0; background: transparent; box-shadow: none; }
+.compo-d1033ff7 .fiche h3 { font: 400 clamp(1.4rem,1.9vw,2.15rem)/1.15 var(--titre); margin: 0 0 .4rem; }
+.compo-d1033ff7 .bain { display: none; }
+.compo-d1033ff7 .composition:has(input[value=bain]:checked) .chambre { display: none; }
+.compo-d1033ff7 .composition:has(input[value=bain]:checked) .bain { display: block; }
+.compo-d1033ff7 .composition figure { position: relative; margin: 0; min-width: 0; padding: 0 0 .7rem .7rem; box-sizing: border-box; width: 100%; align-self: start; }
+.compo-d1033ff7 .composition figure:before { content: ''; position: absolute; inset: .7rem .7rem 0 0; background: #00261e; }
+.compo-d1033ff7 .composition .vue { position: relative; width: 100%; height: clamp(15rem,75vw,25rem); object-fit: cover; object-position: 50% 62%; vertical-align: top; }
+.compo-d1033ff7 .composition .vue.bain { object-position: 50% 53%; }
+.compo-d1033ff7 .sceau { position: absolute; bottom: 1.4rem; left: 0; width: clamp(3.5rem,5vw,5rem); padding: .32rem; background: #01231c; border-radius: 50%; }
+.compo-d1033ff7 .sceau img { display: block; width: 100%; border-radius: 50%; }
+.compo-d1033ff7 .demande .btn { display: inline-flex; margin: 0; min-height: 3rem; align-items: center; box-sizing: border-box; }
+.compo-d1033ff7 .btn:focus-visible { outline: 3px solid #07513f; outline-offset: 5px; }
+.compo-d1033ff7 .btn:hover, .compo-d1033ff7 .btn:active { text-decoration: underline; text-underline-offset: .25em; }
+@media(min-width:52rem) { .compo-d1033ff7 .composition { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(2.4rem,5vw,6rem); }
+.compo-d1033ff7 .platine { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.compo-d1033ff7 .composition figure { max-width: 43rem; }
+.compo-d1033ff7 .composition .vue { height: clamp(24rem,54svh,32rem); }
+.compo-d1033ff7 .demande h2 { font-size: clamp(2.4rem,3.7vw,4.5rem); } }
+@keyframes compo-d1033ff7-linge { from { clip-path: inset(0 0 15% 0); opacity: .5; } to { clip-path: inset(0); opacity: 1; } }
+@keyframes compo-d1033ff7-ficheL { from { transform: translateY(6px); opacity: .4; } to { transform: translateY(0); opacity: 1; } }
+@media(prefers-reduced-motion:no-preference) { .compo-d1033ff7 .composition:focus-within .vue { animation: compo-d1033ff7-linge .48s cubic-bezier(.19,.8,.25,1); }
+.compo-d1033ff7 .composition:focus-within .fiche { animation: compo-d1033ff7-ficheL .35s ease-out; } }
+@media(prefers-reduced-motion:reduce) { .compo-d1033ff7 .platine input { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-d1033ff7, .compo-d1033ff7 *, .compo-d1033ff7 *::before, .compo-d1033ff7 *::after { animation: none !important; transition: none !important; } }
 .compo-012c3350 { padding-inline: var(--bord); padding-block: clamp(3rem,8vw,9rem); background: #00261e; color: #fff; }
 .compo-012c3350 .fin { display: grid; gap: 2rem; align-items: center; }
 .compo-012c3350 h2 { font: 400 clamp(2.5rem,5.4vw,6.8rem)/1.04 var(--titre); letter-spacing: -.04em; margin: 0 0 1.4rem; color: #ead0b3; }
@@ -88,8 +93,8 @@
 <main>
 <section class="page-head"><div class="wrap"><h1>Vous louez votre logement à Annecy ?</h1><p class="lede">L’assistance location de Karelle s’adresse aux propriétaires qui louent leur logement pour de courts séjours.</p></div></section>
 
-<section class="compo compo-95655502" id="entre-deux-sejours">
-<div class="composition"><div class="demande" data-entre="monte"><h2>Entre deux séjours, qui fait quoi ?</h2><p>Choisissez une pièce pour préparer les questions à poser avant de confier vos clés.</p><div class="platine"><label><input type="radio" name="piece-location" value="chambre" checked=""><span>La chambre</span></label><label><input type="radio" name="piece-location" value="bain"><span>La salle de bain</span></label></div><div class="fiche chambre"><h3>Le linge de lit</h3><p>Qui fournit les draps ? Qui les change et les lave entre deux locations ?</p></div><div class="fiche bain"><h3>Le linge de toilette</h3><p>Les serviettes sont-elles fournies ? Que comprend la remise en état de la salle de bain ?</p></div><a class="btn" href="contact.html">Demander un devis</a></div><figure data-entre="ouvre"><img class="vue chambre" src="images/gestion-location-courte-duree.svg" alt="Lit habillé de blanc, coussins verts et fenêtre éclairée par le soleil" width="1046" height="1568" loading="lazy"><img class="vue bain" src="images/conciergerie-de-luxe-annecy.svg" alt="Vasque blanche, robinet noir et linge posé sur un plateau en bois" width="1046" height="1568" loading="lazy"><div class="sceau"><img src="images/symbole.svg" alt="Symbole" width="1182" height="1182" loading="lazy"></div></figure></div>
+<section class="compo compo-d1033ff7" id="entre-deux-sejours">
+<div class="composition"><div class="demande" data-entre="monte"><h2>Entre deux séjours, qui fait quoi ?</h2><p>Choisissez une pièce pour voir les questions sur le linge et la remise en état.</p><div class="platine" role="radiogroup" aria-label="Pièce du logement"><label><input type="radio" name="piece-location" value="chambre" checked=""><span>La chambre</span></label><label><input type="radio" name="piece-location" value="bain"><span>La salle de bain</span></label></div><div class="reponses" aria-live="polite" aria-atomic="true"><div class="fiche chambre"><h3>Le linge de lit</h3><p>Qui fournit les draps ? Qui les change et les lave entre deux locations ?</p></div><div class="fiche bain"><h3>Le linge de toilette</h3><p>Les serviettes sont-elles fournies ? Que comprend la remise en état de la salle de bain ?</p></div></div><a class="btn" href="contact.html">Demander un devis</a></div><figure data-entre="ouvre"><img class="vue chambre" src="images/gestion-location-courte-duree.svg" alt="Lit habillé de blanc, coussins verts et fenêtre éclairée par le soleil" width="1046" height="1568" loading="lazy"><img class="vue bain" src="images/conciergerie-de-luxe-annecy.svg" alt="Vasque blanche, robinet noir et linge posé sur un plateau en bois" width="1046" height="1568" loading="lazy"><div class="sceau"><img src="images/symbole.svg" alt="Symbole" width="1182" height="1182" loading="lazy"></div></figure></div>
 </section>
 
 <section class="section" data-effet="fluide"><div class="wrap">
